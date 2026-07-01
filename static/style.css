@@ -1,0 +1,22 @@
+body{
+    background:#eef2f7;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.card{
+    max-width:700px;
+    margin:auto;
+    border-radius:15px;
+}
+
+textarea{
+    resize:none;
+}
+
+h1{
+    font-weight:bold;
+}
+
+.btn{
+    font-size:18px;
+}
